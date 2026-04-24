@@ -1,0 +1,1 @@
+{"version":2,"rewrites":[{"source":"/api/(.*)","destination":"https://server-ten-wine-83.vercel.app/api/$1"}]}
